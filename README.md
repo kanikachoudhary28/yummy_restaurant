@@ -1,0 +1,69 @@
+# 🍽️ Yummy Restaurant - Multi-Role Restaurant Management System
+
+A web-based restaurant management system built with PHP and MySQL, 
+featuring a complete food ordering workflow with three user roles.
+
+## 🔑 User Roles
+
+### 👨‍💼 Admin
+- Add and manage restaurants
+- Approve or reject food items submitted by restaurants
+- Manage overall platform
+
+### 🍴 Restaurant
+- Receive notification when added by admin
+- Fill and manage restaurant profile
+- Add food items (sent to admin for approval)
+
+### 👤 User
+- Browse approved food items
+- Add items to cart and wishlist
+- Place orders using **Razorpay** payment gateway
+- Buy Now option available
+
+## ✨ Features
+- 3-role authentication system (Admin, Restaurant, User)
+- Food approval workflow (Restaurant → Admin → User)
+- Razorpay payment gateway integration
+- Add to Cart & Wishlist
+- Forgot Password functionality
+- Restaurant notification system
+- Admin dashboard with approval panel
+
+## 🛠️ Tech Stack
+- **Backend:** PHP (Core, no framework)
+- **Database:** MySQL
+- **Frontend:** HTML, CSS, JavaScript
+- **Payment:** Razorpay
+- **Server:** XAMPP / WAMP
+
+## ⚙️ Setup Instructions
+
+1. Clone the repository
+
+git clone https://github.com/kanikachoudhary28/yummy_restaurant.git
+2. Import database
+   - Open phpMyAdmin
+   - Create a new database
+   - Import `config/database.sql`
+
+3. Configure database
+   - Copy `config/db.example.php` → `config/db.php`
+   - Fill in your database credentials
+
+4. Run the project
+   - Place folder in `htdocs/` (XAMPP) 
+   - Open `http://localhost/yummy_restaurant`
+
+## 📂 Project Structure
+yummy_restaurant/
+├── admin/        # Admin panel files
+├── restaurant/   # Restaurant panel files
+├── user/         # User panel files
+├── includes/     # Common files (header, footer, navbar)
+├── assets/       # CSS, JS files
+├── config/       # Database configuration
+└── index.php     # Entry point
+
+## 👩‍💻 Developer
+**Kanika Choudhary**  
