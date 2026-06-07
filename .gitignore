@@ -1,0 +1,9 @@
+vendor/
+node_modules/
+config/db.php
+*.log
+error_log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
