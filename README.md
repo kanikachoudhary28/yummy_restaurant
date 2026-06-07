@@ -33,37 +33,65 @@ featuring a complete food ordering workflow with three user roles.
 ## 🛠️ Tech Stack
 - **Backend:** PHP (Core, no framework)
 - **Database:** MySQL
-- **Frontend:** HTML, CSS, JavaScript
+- **Frontend:** HTML, CSS, JavaScript, Jquery, Bootstrap
 - **Payment:** Razorpay
-- **Server:** XAMPP / WAMP
+- **Server:** XAMPP 
 
 ## ⚙️ Setup Instructions
 
-1. Clone the repository
+1. **Clone the repository**
 
+```bash
 git clone https://github.com/kanikachoudhary28/yummy_restaurant.git
-2. Import database
+```
+
+2. **Import database**
    - Open phpMyAdmin
    - Create a new database
    - Import `config/database.sql`
 
-3. Configure database
+3. **Configure database**
    - Copy `config/db.example.php` → `config/db.php`
    - Fill in your database credentials
 
-4. Run the project
-   - Place folder in `htdocs/` (XAMPP) 
+4. **Run the project**
+   - Place folder in `htdocs/` (XAMPP)
    - Open `http://localhost/yummy_restaurant`
 
 ## 📂 Project Structure
+
+```
 yummy_restaurant/
-├── admin/        # Admin panel files
-├── restaurant/   # Restaurant panel files
-├── user/         # User panel files
-├── includes/     # Common files (header, footer, navbar)
-├── assets/       # CSS, JS files
-├── config/       # Database configuration
-└── index.php     # Entry point
+├── admin/              # Admin panel files
+│   ├── dashboard.php
+│   ├── restaurants.php
+│   ├── approvals.php
+│   └── add-restaurant.php
+├── restaurant/         # Restaurant panel files
+│   ├── dashboard.php
+│   ├── menu.php
+│   ├── add_food.php
+│   ├── profile.php
+│   └── notifications.php
+├── user/               # User panel files
+│   ├── home.php
+│   ├── cart.php
+│   ├── wishlist.php
+│   ├── checkout.php
+│   └── my_orders.php
+├── includes/           # Common files
+│   ├── header.php
+│   ├── footer.php
+│   └── navbar.php
+├── assets/             # CSS, JS files
+├── config/             # Database configuration
+│   ├── db.example.php
+│   └── database.sql
+├── index.php           # Entry point
+├── login.php
+├── register.php
+└── logout.php
+```
 
 ## 👩‍💻 Developer
 **Kanika Choudhary**  
