@@ -1,9 +1,5 @@
 # 🍽️ Yummy Restaurant - Multi-Role Restaurant Management System
 
-## 🌐 Live Demo
-You can check out the live working demo of this project here:
-👉 **[Yummy Restaurant Live Demo](http://yummy-restaurant.infinityfreeapp.com/php/restaurant/index.php)**
-
 A web-based restaurant management system built with PHP and MySQL, 
 featuring a complete food ordering workflow with three user roles.
 
